@@ -1,0 +1,19 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "clangd.path": "d:\\ESP-IDF\\Tool\\tools\\esp-clang\\15.0.0-23786128ae\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\Aliceykr\\Desktop\\do_away_esp\\do_away_esp\\build"
+  ],
+  "idf.currentSetup": "d:\\ESP-IDF\\v5.1.2\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.portWin": "COM7",
+  "idf.flashType": "UART",
+  "C_Cpp.errorSquiggles": "disabled"
+}
